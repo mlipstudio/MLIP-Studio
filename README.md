@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/1243227927.svg)](https://doi.org/10.5281/zenodo.23377766)
 
-**An open platform for interactive benchmarking and simulations using machine learning interatomic potentials**
+**An Interactive Platform for Atomistic Simulations and Benchmarking of Machine Learning Interatomic Potentials**
 
 MLIP Studio is a Streamlit-based web application for running, testing, comparing, and benchmarking universal machine learning interatomic potentials (MLIPs) for atomistic simulations of molecules and materials. It brings more than 60 pretrained MLIPs into a single graphical interface, so users can evaluate structures, compare models, run common simulation tasks, and benchmark against reference data without writing custom scripts for every model family.
 
